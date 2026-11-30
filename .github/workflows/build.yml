@@ -16,8 +16,7 @@ jobs:
           gradle-version: 8.9
       - run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
       - run: gradle assembleDebug --no-daemon
-        working-directory: pixelbar2
       - uses: actions/upload-artifact@v4
         with:
           name: pixel-status-bar-apk
-          path: pixelbar2/app/build/outputs/apk/debug/app-debug.apk 
+          path: app/build/outputs/apk/debug/app-debug.apk 
